@@ -46,3 +46,16 @@ submit the edited file with `sbatch demo.sbatch`.
 Batch generation and local payload execution were tested on macOS.
 The submission response and both status paths were tested with mock
 Slurm commands. A live Slurm cluster test is pending.
+
+## Jupyter demo
+
+Open [slurm_workflow_demo.ipynb](slurm_workflow_demo.ipynb) in VS Code
+or JupyterLab. Select a Python 3.8+ kernel and run all cells from the
+repository folder.
+
+The notebook reuses the command-line tools to generate a batch script,
+submit it, track the returned job ID, and display the output log.
+
+The demo uses mock Slurm commands, so it can run without cluster access.
+The job payload runs locally with Bash and writes `5050` to the demo log.
+Validation on a live Slurm cluster is pending.
